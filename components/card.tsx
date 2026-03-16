@@ -1,6 +1,8 @@
 "use client";
 import { decrement, increment } from "@/lib/features/counter/counterSlice";
 import { useAppDispatch, useAppSelector } from "@/lib/hooks";
+import { Button } from "./ui/button";
+
 
 export default function Card() {
     // UI received data from global state 
@@ -12,8 +14,8 @@ export default function Card() {
     return (
         <section>
             <h2>{count}</h2>
-            <button onClick={() => dispatch(increment())}>Increases +</button>
-            <button onClick={() => dispatch(decrement())}>Decrement -</button>
+            <Button onClick={() => dispatch(increment())}>Increases +</Button>
+            <Button onClick={() => dispatch(decrement())}>Decrement -</Button>
         </section>
     )
 }

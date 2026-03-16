@@ -1,5 +1,5 @@
-import Card from "./components/card";
-import TextCard from "./components/text-card";
+import Card from "../components/card";
+import TextCard from "../components/text-card";
 
 
 export default function Home() {
